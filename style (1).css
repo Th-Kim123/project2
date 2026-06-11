@@ -1,0 +1,64 @@
+body {
+  background: rgba(90, 136, 215, 0.36);
+}
+p {
+  color: black;
+  font-family:  "Comic Sans MS",cursive;
+}
+a{
+  font-family:  "Comic Sans MS",cursive;
+  color: #0019ff;
+}
+h1 {
+ 
+  background-color: rgba(255, 248, 101, 0.37);
+  text-align: center;
+  font-size: 20px;
+  border-style: groove;
+  font-family:  "Comic Sans MS",cursive;
+  height: 50px;
+
+}
+img{
+  width:200px;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 20px;
+  border-top-right-radius: 40px;
+}
+
+.header{
+  background: tomato;
+}
+.main{
+  background: lightgreen;
+  font-size: 12px;
+  font-family: "Comic Sans MS",cursive;
+}
+
+.container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  grid-row-gap: 20px;
+  grid-column-gap: 20px;
+  align-items: center;
+  }
+.link{
+font-size: 20px;
+}
+
+.footer{
+  font-size: 10px;
+  font-family:  "Comic Sans MS",cursive;
+}
+a:hover {
+  color: #f8ff00; 
+}
+
+.discription{
+  color:darkslategray;
+}
+
+
